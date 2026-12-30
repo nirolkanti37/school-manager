@@ -846,7 +846,7 @@ const stuOf=id=>db.students.find(s=>s.id===id);
 
 /* লগইন ও সার্ভার সংযোগ */
 const SS={get(k){try{return sessionStorage.getItem(k)}catch(x){return mem['s'+k]||null}},set(k,v){try{sessionStorage.setItem(k,v)}catch(x){mem['s'+k]=v}},del(k){try{sessionStorage.removeItem(k)}catch(x){delete mem['s'+k]}}};
-const API_DEFAULT='';
+const API_DEFAULT='https://script.google.com/macros/s/AKfycbxD6iV9Ow-o0Ef0xESgLq_FNPcb0Drl-SaU5csfb_cQnJBBGWYoLwJuroW95y19tir4Nw/exec';
 const apiUrl=()=>LS.get('sm_api')||API_DEFAULT||'';
 let TOKEN=SS.get('sm_tok')||'',USER=null,PERM=null,IT;
 try{USER=JSON.parse(SS.get('sm_user')||'null')}catch(x){}
